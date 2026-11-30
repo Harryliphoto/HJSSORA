@@ -4,7 +4,7 @@
 
 ## I. 项目简介
 
-本项目以 RayCloudSim 的 Python 离散事件仿真平台为基础，加入了有向无环图（DAG）任务建模，并实现了我们提出的 HJSSORA 算法。仿真场景由终端设备、边缘服务器和云服务器组成，用于研究子任务依赖如何影响卸载决策、网络传输和计算资源分配。[RayCloudSim 上游仓库](https://github.com/ZhangRui111/RayCloudSim.git)
+本项目以 RayCloudSim 的 Python 离散事件仿真平台为基础，加入了有向无环图（DAG）任务建模，并实现了我们提出的 HJSSORA 算法。仿真场景由终端设备、边缘服务器和云服务器组成，用于研究子任务依赖如何影响卸载决策、网络传输和计算资源分配。[RayCloudSim仓库](https://github.com/ZhangRui111/RayCloudSim.git)
 
 应用以 DAG 表示，节点对应子任务，有向边表示执行依赖。只有所有前驱子任务完成后，后继子任务才可被调度。应用完成时间（TCT）从应用生成时刻起计，直到最后一个子任务完成。
 
@@ -86,18 +86,6 @@ python -m examples.DAG_examples.pretrain_service_dependency_gat --dag-template-d
   author    = {Li, Ziheng and Liu, Xiaoying and Zheng, Kechen},
   booktitle = {2026 IEEE Global Communications Conference (GLOBECOM)},
   year      = {2026}
-}
-```
-
-上游 RayCloudSim 的引用如下。
-
-```bibtex
-@article{zhang2022osttd,
-  title={OSTTD: Offloading of Splittable Tasks with Topological Dependence in Multi-Tier Computing Networks},
-  author={Zhang, Rui and Chu, Xuesen and Ma, Ruhui and Zhang, Meng and Lin, Liwei and Gao, Honghao and Guan, Haibing},
-  journal={IEEE Journal on Selected Areas in Communications},
-  year={2022},
-  publisher={IEEE}
 }
 ```
 

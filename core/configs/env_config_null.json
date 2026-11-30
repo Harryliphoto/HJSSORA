@@ -1,0 +1,19 @@
+{
+    "Basic": {
+        "VisFrame": "off",
+        "ParallelCPU": true,
+        "ComputeAllocationMode": "kkt",
+        "EventCPUReuseFactor": 1.0,
+        "Train": "off",
+        "Test": "off"
+    },
+    "VisFrame": {
+        "LogInfoPath": "logs/vis",
+        "LogFramesPath": "logs/vis/frames",
+        "TargetNodeList": []
+    },
+    "Train": {
+        "CloseLogger": "True"
+    },
+    "Test": {}
+}

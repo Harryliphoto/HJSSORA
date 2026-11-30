@@ -1,0 +1,63 @@
+{
+  "wireless_channel": {
+    "PathLossExponent": 2.0,
+    "NoisePower": -110.0,
+    "SubchannelBandwidth": 10000000.0,
+    "SlotDuration": 0.5,
+    "DefaultMaxTransmitPower": 23,
+    "DefaultRadius": 100.0
+  },
+  "node_defaults": {
+    "MaxBufferSize": 1e+27,
+    "IdleEnergyCoef": 0.01,
+    "ExeEnergyCoef": 1e-27,
+    "ServiceCacheCapacity": 4e10
+  },
+  "wireless_node_defaults": {
+    "MaxTransmitPower": 23,
+    "Radius": 100.0,
+    "ServiceCacheCapacity": 1e10
+  },
+  "service": {
+    "categories": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "category_weights": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "task_size_range": [
+      8000000,
+      80000000
+    ],
+    "sizes": {
+      "A": 10,
+      "B": 20.0,
+      "C": 30.0,
+      "D": 30.5,
+      "E": 20.5,
+      "F": 20.5,
+      "G": 10.0,
+      "H": 40.0,
+      "I": 40.5,
+      "J": 20.0
+    }
+  }
+}

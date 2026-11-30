@@ -1,0 +1,68 @@
+{
+    "Nodes": [
+        {
+            "NodeType": "Node",
+            "NodeName": "n0",
+            "NodeId": 0,
+            "MaxCpuFreq": 1e9,
+            "MaxBufferSize": 1e27,
+            "LocX": 16,
+            "LocY": 68,
+            "IdleEnergyCoef": 0.01,
+            "ExeEnergyCoef": 1e-27,
+            "MaxTransmitPower": 10,
+            "Radius": 10,
+            "Power": 10
+        },
+        {
+            "NodeType": "Node",
+            "NodeName": "n1",
+            "NodeId": 1,
+            "MaxCpuFreq": 1e9,
+            "MaxBufferSize": 1e27,
+            "LocX": 63,
+            "LocY": 47,
+            "IdleEnergyCoef": 0.01,
+            "ExeEnergyCoef": 1e-27,
+            "MaxTransmitPower": 10,
+            "Radius": 10,
+            "Power": 10
+        },
+        {
+            "NodeType": "WirelessNode",
+            "NodeName": "wn0",
+            "NodeId": 2,
+            "MaxCpuFreq": 1e9,
+            "MaxBufferSize": 1e27,
+            "LocX": 60,
+            "LocY": 50,
+            "IdleEnergyCoef": 0.01,
+            "ExeEnergyCoef": 1e-27,
+            "MaxTransmitPower": 10,
+            "Radius": 10,
+            "Power": 10
+        },
+        {
+            "NodeType": "WirelessNode",
+            "NodeName": "wn1",
+            "NodeId": 2,
+            "MaxCpuFreq": 1e9,
+            "MaxBufferSize": 1e27,
+            "LocX": 60,
+            "LocY": 40,
+            "IdleEnergyCoef": 0.01,
+            "ExeEnergyCoef": 1e-27,
+            "MaxTransmitPower": 10,
+            "Radius": 10,
+            "Power": 10
+        }
+    ],
+    "Edges": [
+        {
+            "EdgeType": "Link",
+            "SrcNodeID": 0,
+            "DstNodeID": 1,
+            "Bandwidth": [1e9, 1e9]
+        }
+    ]
+}
